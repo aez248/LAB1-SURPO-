@@ -1,0 +1,2 @@
+Common line
+Line 2: base
