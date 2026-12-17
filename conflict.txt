@@ -1,2 +1,2 @@
 Common line
-Line 2: base
+Line 2: version from branch B
