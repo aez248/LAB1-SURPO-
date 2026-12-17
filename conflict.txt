@@ -1,2 +1,2 @@
 Common line
-Line 2: version from branch A
+Line 2: merged version from A and B
